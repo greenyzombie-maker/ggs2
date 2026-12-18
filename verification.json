@@ -1,0 +1,49 @@
+{
+  "meshes": [
+    {
+      "pathId": 4785670613240621935,
+      "vertices": 4491,
+      "triangles": 7428,
+      "name": "m_body02_type01_lod0"
+    },
+    {
+      "pathId": -1422590218868116178,
+      "vertices": 4491,
+      "triangles": 7428,
+      "name": "m_body02_type01_lod1"
+    },
+    {
+      "pathId": 7809781636918957715,
+      "vertices": 4491,
+      "triangles": 7428,
+      "name": "m_body02_type01_lod2"
+    },
+    {
+      "pathId": 4870263881894664931,
+      "vertices": 4491,
+      "triangles": 7428,
+      "name": "m_body02_type01_lod3"
+    },
+    {
+      "pathId": 2645709412855218677,
+      "vertices": 4491,
+      "triangles": 7428,
+      "name": "m_body02_type01_lod4"
+    }
+  ],
+  "material": {
+    "material_id": 8000000000000000011,
+    "albedo_id": 8000000000000000012,
+    "mask_id": 8000000000000000014,
+    "mask_color_space": 0,
+    "mask_pixel_sha256": "d6031928dab33a231124ad67fda6c4a5ae7c2937e19debbb5e9b1b3f40a7bc36",
+    "width": 2048,
+    "height": 2048,
+    "pixel_sha256": "471211821195d16dbe9c27a8675a636c083034bd74bcc4f8241b1c0eb4a78609",
+    "shader_file_id": 4,
+    "shader_path_id": -4618215617218459765
+  },
+  "gameFilesWritten": 0,
+  "originalBytes": 917887,
+  "patchedBytes": 7427366
+}

@@ -1,0 +1,155 @@
+{
+  "gameBuild": "26807668",
+  "spriteCount": 411,
+  "sources": {
+    "ui-skincenter-icons_assets_body.bundle": "bc0d76217e6ee3f360ae1f2a1e098c9810ce6d7d7fb95c3f6bb3d7d63f9c9690",
+    "ui-spriteatlas_assets_bodiesspriteatlas_hd.bundle": "9b55c3c076a911f780b5b6996495d262f0c27079583edfb83d7bc8babdaa41d2",
+    "ui-skincenter-icons_assets_fbody.bundle": "1675a67f4446cb10b859533c1c5bb2cb7cea369f28360ca677a37717701c9b21",
+    "ui-spriteatlas_assets_fbodiesspriteatlas_hd.bundle": "e014acd6fdc91fd24dab010dfe32aa3b336217017abecc7963fb63a08affe8f7",
+    "ui-skincenter-icons_assets_hair.bundle": "10a7631789a4543c61a951f412b6b79c792ea4c140fedc1d4558906e504ca2ce",
+    "ui-spriteatlas_assets_hairsspriteatlas_hd.bundle": "e853898b101299c7c2ebbd5b3447b8b5bef6f8cb140e1baee05274d993f55099",
+    "ui-skincenter-icons_assets_fhair.bundle": "a764e3ec29df1c11092406e6b89c780657508b00d6ce7da776b2d877455d734d",
+    "ui-spriteatlas_assets_fhairsspriteatlas_hd.bundle": "6cbf07ff218ab2c53446addb1551473cb8052827e7a472476ca978c689f5f906",
+    "ui-skincenter-icons_assets_head.bundle": "3ec56a37d64275ac9208b2584c5b1871ba376a88c7a448db16ed1006db28dfa0",
+    "ui-spriteatlas_assets_headsspriteatlas_hd.bundle": "8dc86783b8e611130bbeb76ecb45c93fb75bada748e5fb5e4561859c8abd4ff7",
+    "ui-skincenter-icons_assets_fhead.bundle": "53867bee90c4ded4399dc5b77ceb4cdb75255ba9c0031d21862052215d128c23",
+    "ui-spriteatlas_assets_fheadsspriteatlas_hd.bundle": "b5d8521a798dec8f181dcdc92f7da48e049500cff5d01b204e8206c33ef78676",
+    "ui-skincenter-icons_assets_beard.bundle": "55d15c6480a677e77ae69d0ee96b46dffd99a756341ff4cd340bd74119c84345",
+    "ui-spriteatlas_assets_beardsspriteatlas_hd.bundle": "17807c7c3ab4208ac33c085e7223c4e6364a86fc1ee57007cc705e337ef5d7ca",
+    "ui-skincenter-icons_assets_mark.bundle": "53e780362334d639a020f85d06dee2b16179a95f80b356745b6eafc5746d0b42",
+    "ui-spriteatlas_assets_marksspriteatlas_hd.bundle": "2318a5ecc4dbc9af6198b253fcd0743353dc144121a77db060a8feb55c7b82fc",
+    "ui-skincenter-icons_assets_fmark.bundle": "5d16d21e9a5e51c2d17093bdf581803d29caf002780beed248583064c5120238",
+    "ui-spriteatlas_assets_fmarksspriteatlas_hd.bundle": "da77b6657385eb5b3662da3cbf8c55b6c4600c3183cc40e1fc198ff0b93d68cb",
+    "ui-skincenter-icons_assets_bag.bundle": "ea5936ce8f3fae280dd1628f2ba477d9c5ec543923848a84d3a9e1398b14eea1",
+    "ui-spriteatlas_assets_bagsspriteatlas_hd.bundle": "17bd2e0d69278a14f329d450146d5d7649e0897d05932114bf60bf5553ca50d9",
+    "ui-skincenter-icons_assets_fbag.bundle": "162cab502b0ca761ced5d3e778c40c4db5b25e80e06574ba93476ee12edbff7b",
+    "ui-spriteatlas_assets_fbagsspriteatlas_hd.bundle": "61220d246dc02f9dd08f31358e28b4a6a83c4353b9578f15a60d1ea67bc6fcfc",
+    "ui-skincenter-icons_assets_mask.bundle": "e54aa859b529fb08847d1a63e5d17804bac326b60d23daedecdf316e3aaa2a8e",
+    "ui-spriteatlas_assets_masksspriteatlas_hd.bundle": "ca64d25a4b80ff18492cd97b9ec60ddceadd4fffdb446e6c5678af5fcb7667ca",
+    "ui-skincenter-icons_assets_fmask.bundle": "8875596434604e9855ed344cad7df8faf7f7f65cee283d1b0868c9b65e992909",
+    "ui-spriteatlas_assets_fmasksspriteatlas_hd.bundle": "9c3b13633bf685876bf7b72464c66181f7dc95260c1f2c58cf542e89e242d9c7",
+    "ui-skincenter-icons_assets_keychain.bundle": "35c45227b97c24fcb930f0a323dac9e95e547b00fcf788551f5c0d1b22a0a700",
+    "ui-spriteatlas_assets_keychainsspriteatlas_hd.bundle": "69c363e558c83973dbdeb735972f78d7431a932c89ef15d79be7ea8a0281dbcb",
+    "ui-skincenter-icons_assets_tattoo.bundle": "43893553303f673493598afb6e57ace75b2ed868b7b7d9f2232ec53170448449",
+    "ui-spriteatlas_assets_tattoospriteatlas_hd.bundle": "d36855a03f7d9a8b1c0798f0005d90b2809ec343018291d48a41f476ad996c39",
+    "ui-skincenter-icons_assets_fmakeup.bundle": "208ce67ed6347419aa506067cc9e4c8168ed4e6d82f42c2be70712f63b957337",
+    "ui-spriteatlas_assets_fmakeupsspriteatlas_hd.bundle": "df42cefcae916d902311d0c5813b8abc46f5f663a86030cd19955c9c4d3b47b9",
+    "ui-spriteatlas_assets_weaponsspriteatlas_4k.bundle": "1b7101a44dd0c24b8224171e656022555183229e1950246380f73003eb82bbd6",
+    "ui-spriteatlas_assets_weaponsspriteatlas_hd.bundle": "8ca0f24d102a0abef7e74b1b7264dbb22e57184eed163e32286c301439032fb2"
+  },
+  "catalogSha256": "505bfa08be527e557e6044d41a331e23da7f1b7045fa2132598fe82f5cabd7df",
+  "literalSourceSha256": "4315c015bb58712252f28cb0e2724a7127ff48a06140208780036199628bc3b6",
+  "failures": [
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Pistols",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Trust_No_One",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_No_risk",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Tattoo_B",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Set_1_Abs",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Scorpion",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_L",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Fearless_1",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Smile",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Fearless_2",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Fire",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Eagle",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Crown",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_S",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Luck",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Funny_mask",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Spider",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_One_life",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_No_glory",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Back",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Skull_with_knives",
+      "error": "Sprite image is empty or exceeds export bounds"
+    },
+    {
+      "family": "tattoo",
+      "id": "Tattoo_Sad_mask",
+      "error": "Sprite image is empty or exceeds export bounds"
+    }
+  ],
+  "indexErrors": []
+}
